@@ -1,0 +1,1001 @@
+Date,Category,Region,Quantity,Discount,Profit,Sales
+2024-07-04,Technology,East,7,0,1092.03,4840.2
+2024-01-18,Furniture,North,2,0.05,232.86,1206.76
+2024-04-20,Office Supplies,East,9,0.05,164.53,618.41
+2024-11-09,Furniture,North,10,0,1156.07,4857.23
+2024-03-12,Office Supplies,North,9,0.05,358.18,1592.42
+2024-05-06,Furniture,North,9,0.2,1152.97,5255.3
+2024-05-16,Office Supplies,North,3,0.05,34.22,403.95
+2024-04-06,Technology,North,8,0.2,993.58,3409.23
+2024-08-28,Furniture,East,10,0.05,967.19,3486.05
+2024-02-12,Furniture,North,7,0.2,416.62,3483.05
+2024-09-05,Technology,East,9,0,2052.29,8758.63
+2024-04-25,Furniture,South,2,0,30.34,376.6
+2024-02-11,Office Supplies,West,2,0,118.31,542.61
+2024-11-26,Furniture,South,9,0.1,558.33,6119.79
+2024-10-07,Furniture,North,9,0.2,1545.12,5977.23
+2024-12-29,Technology,West,9,0.2,550.93,1888.76
+2024-10-29,Furniture,East,5,0.05,644.99,2627.71
+2024-01-12,Furniture,West,9,0.1,447.0,2506.84
+2024-02-20,Technology,West,4,0.2,84.18,677.09
+2024-09-28,Furniture,East,2,0.1,311.76,1689.04
+2024-04-20,Office Supplies,West,6,0.2,108.91,694.82
+2024-06-14,Office Supplies,West,10,0.05,914.58,3542.1
+2024-04-21,Technology,South,1,0,115.82,488.01
+2024-09-13,Technology,South,7,0.1,162.78,1202.98
+2024-09-07,Furniture,South,3,0.05,81.64,1564.89
+2024-07-12,Furniture,East,10,0.1,359.87,2487.23
+2024-11-05,Office Supplies,West,6,0,680.07,3474.18
+2024-06-05,Office Supplies,South,4,0,363.46,1952.43
+2024-11-14,Furniture,West,3,0.05,206.65,963.41
+2024-01-01,Furniture,East,7,0.1,432.2,1592.38
+2024-04-26,Technology,East,3,0.1,98.06,689.66
+2024-11-06,Office Supplies,East,3,0.05,74.25,393.7
+2024-02-19,Furniture,North,1,0.1,33.95,213.73
+2024-12-14,Office Supplies,West,8,0.05,1833.64,6707.49
+2024-01-21,Furniture,East,9,0.05,1017.51,6117.24
+2024-05-20,Office Supplies,East,2,0.05,237.45,1608.55
+2024-04-29,Office Supplies,North,1,0.05,61.26,773.16
+2024-08-31,Furniture,East,10,0.2,138.75,1789.83
+2024-08-07,Furniture,West,6,0.05,99.73,351.88
+2024-01-11,Technology,South,7,0.05,257.35,963.43
+2024-03-07,Technology,South,8,0.05,132.53,1918.72
+2024-09-14,Furniture,South,8,0.05,1280.31,4943.99
+2024-05-04,Office Supplies,East,4,0.05,642.25,2678.94
+2024-03-25,Furniture,East,8,0.05,905.7,5120.86
+2024-10-20,Furniture,West,9,0.1,153.79,2450.17
+2024-10-27,Furniture,South,2,0.1,370.14,1391.98
+2024-04-19,Technology,West,8,0,1298.35,7095.33
+2024-06-03,Office Supplies,South,5,0.2,219.36,903.89
+2024-12-29,Furniture,East,6,0,171.34,909.89
+2024-02-12,Furniture,East,10,0.1,1958.64,7010.66
+2024-06-25,Technology,West,6,0,106.42,540.86
+2024-07-29,Office Supplies,North,5,0.2,323.04,1157.19
+2024-04-03,Technology,North,1,0.05,215.65,760.85
+2024-05-06,Office Supplies,East,6,0.05,60.13,416.53
+2024-11-11,Furniture,North,4,0,105.26,585.85
+2024-08-19,Office Supplies,West,10,0.05,2147.38,7891.76
+2024-08-05,Technology,North,1,0,249.32,958.39
+2024-07-08,Furniture,South,3,0.05,276.18,2746.39
+2024-12-14,Furniture,West,1,0,72.65,733.72
+2024-05-22,Furniture,East,1,0,84.44,664.53
+2024-08-09,Office Supplies,South,8,0.2,517.79,4037.66
+2024-11-17,Furniture,North,3,0.1,312.27,1044.31
+2024-05-09,Office Supplies,South,3,0.05,406.61,2292.75
+2024-08-04,Technology,West,5,0.1,186.34,645.79
+2024-11-07,Office Supplies,North,3,0.1,60.15,320.87
+2024-10-03,Furniture,North,9,0.2,215.47,745.88
+2024-10-14,Furniture,East,5,0.05,574.52,2783.08
+2024-08-08,Technology,South,7,0,165.53,2250.93
+2024-06-18,Furniture,West,8,0.05,500.38,2230.4
+2024-12-08,Office Supplies,East,5,0.05,412.17,2486.35
+2024-01-04,Technology,East,4,0.1,209.01,2782.02
+2024-03-10,Technology,North,1,0.1,72.92,369.9
+2024-12-03,Furniture,West,2,0.2,359.78,1465.2
+2024-08-03,Furniture,East,6,0.2,472.48,3055.02
+2024-03-12,Technology,South,6,0.05,185.09,1512.64
+2024-02-28,Technology,West,2,0.05,96.53,929.88
+2024-09-10,Technology,North,1,0,51.67,512.98
+2024-10-24,Furniture,South,5,0.2,535.59,3727.16
+2024-11-14,Technology,East,8,0,158.24,2990.2
+2024-10-25,Office Supplies,West,3,0.05,41.62,352.01
+2024-12-25,Office Supplies,East,1,0,66.36,223.41
+2024-07-19,Office Supplies,East,3,0.1,22.2,393.74
+2024-02-23,Office Supplies,South,8,0,226.28,757.84
+2024-08-01,Office Supplies,East,5,0.1,58.15,533.49
+2024-05-23,Furniture,West,2,0.2,136.64,615.49
+2024-02-26,Office Supplies,South,10,0.2,503.91,3087.0
+2024-11-06,Office Supplies,South,5,0.05,341.61,3117.93
+2024-04-06,Office Supplies,South,7,0.05,46.68,596.02
+2024-09-23,Furniture,West,10,0.05,944.26,6244.46
+2024-02-11,Furniture,South,3,0,150.89,971.52
+2024-09-08,Furniture,West,7,0.05,623.49,5786.5
+2024-04-26,Furniture,West,1,0,253.74,901.6
+2024-07-07,Technology,South,4,0,225.6,1109.11
+2024-02-04,Furniture,North,10,0.2,104.24,834.96
+2024-10-17,Furniture,West,8,0.05,339.33,2210.89
+2024-10-11,Office Supplies,East,6,0,650.79,2609.64
+2024-08-31,Technology,North,9,0,1703.32,6625.3
+2024-06-13,Furniture,North,1,0.05,44.49,248.57
+2024-09-08,Technology,North,1,0.2,59.31,414.79
+2024-10-01,Furniture,West,2,0,50.71,470.1
+2024-12-28,Office Supplies,East,5,0,197.1,1817.22
+2024-01-05,Technology,West,10,0,1176.89,5521.96
+2024-12-23,Technology,North,4,0.1,328.61,2560.91
+2024-01-25,Furniture,South,4,0.05,629.15,3478.08
+2024-12-25,Office Supplies,North,8,0.2,366.8,4823.08
+2024-01-25,Office Supplies,East,8,0,189.67,1221.99
+2024-02-15,Furniture,West,6,0.05,130.12,1042.15
+2024-01-05,Furniture,South,5,0,342.07,2456.29
+2024-03-08,Technology,East,5,0,923.74,4690.69
+2024-11-12,Furniture,North,3,0.2,518.0,1914.47
+2024-09-02,Office Supplies,South,7,0.2,820.8,3197.42
+2024-08-14,Technology,East,7,0.1,442.76,4835.6
+2024-02-01,Furniture,West,7,0,428.69,1923.35
+2024-12-08,Technology,North,5,0.2,683.14,3329.35
+2024-02-21,Furniture,North,9,0.2,584.67,2337.09
+2024-07-08,Furniture,East,3,0.1,238.24,2148.9
+2024-09-09,Office Supplies,West,8,0.2,600.38,2693.97
+2024-03-08,Technology,South,8,0.1,98.35,1394.37
+2024-11-27,Technology,West,4,0.1,929.13,3288.09
+2024-09-14,Technology,North,1,0.2,22.92,103.14
+2024-02-09,Furniture,West,9,0.05,494.41,1823.11
+2024-06-20,Office Supplies,South,5,0,495.99,1982.74
+2024-10-05,Technology,East,5,0.1,126.8,1313.26
+2024-03-28,Furniture,North,9,0.2,166.06,3067.09
+2024-09-19,Furniture,North,8,0,108.11,930.19
+2024-12-06,Technology,South,2,0.1,153.27,544.36
+2024-10-07,Technology,North,3,0.05,193.03,732.49
+2024-03-21,Technology,South,2,0.1,44.59,753.54
+2024-04-30,Technology,West,7,0.05,267.36,3551.54
+2024-05-31,Office Supplies,West,9,0,2613.47,8801.5
+2024-09-03,Office Supplies,North,7,0.2,1396.93,5149.86
+2024-07-11,Technology,East,4,0.05,20.48,231.87
+2024-12-19,Technology,East,8,0.2,187.65,2226.26
+2024-11-23,Furniture,East,2,0.05,145.59,1027.9
+2024-10-14,Furniture,South,5,0.1,546.05,2122.62
+2024-07-03,Technology,South,9,0.05,1302.74,6013.49
+2024-06-16,Furniture,South,5,0,1050.87,3512.49
+2024-10-05,Furniture,North,7,0.2,994.69,4221.05
+2024-12-28,Furniture,East,2,0.1,404.13,1633.16
+2024-12-26,Office Supplies,East,8,0.1,675.61,4911.43
+2024-05-09,Technology,South,2,0.1,417.66,1609.75
+2024-01-04,Office Supplies,North,9,0,501.08,7095.05
+2024-04-16,Office Supplies,North,7,0,777.12,5340.81
+2024-11-01,Furniture,South,6,0.1,332.97,1755.69
+2024-03-05,Furniture,East,7,0.2,1044.49,4754.81
+2024-07-07,Technology,South,8,0.1,352.07,2775.17
+2024-03-21,Furniture,East,1,0.1,10.09,185.32
+2024-01-27,Office Supplies,South,3,0.2,80.99,443.06
+2024-08-17,Technology,East,10,0.2,723.91,5486.91
+2024-12-25,Office Supplies,West,7,0.1,627.57,2520.51
+2024-03-30,Technology,West,6,0.1,492.31,3822.39
+2024-04-12,Furniture,South,8,0,165.94,1368.94
+2024-01-30,Furniture,East,6,0.05,1045.2,4136.11
+2024-06-11,Technology,North,3,0.2,133.92,856.3
+2024-06-19,Office Supplies,North,7,0.05,1166.91,5370.03
+2024-08-31,Technology,West,7,0.05,1234.88,5994.35
+2024-12-03,Furniture,West,8,0.1,1838.35,6251.96
+2024-10-04,Furniture,West,7,0.05,225.42,1169.16
+2024-12-11,Technology,West,3,0.1,589.82,2364.34
+2024-11-13,Technology,East,8,0.2,283.94,1286.78
+2024-03-08,Furniture,East,10,0.2,329.3,3386.11
+2024-09-01,Technology,East,4,0.05,180.95,3132.47
+2024-11-22,Technology,North,6,0.05,654.28,2900.63
+2024-10-11,Technology,South,7,0,182.75,967.18
+2024-02-20,Technology,North,5,0.05,876.6,3782.75
+2024-07-11,Technology,North,2,0,490.0,1808.62
+2024-02-07,Technology,South,6,0.05,1270.61,4632.55
+2024-03-27,Technology,South,8,0.1,128.08,432.47
+2024-05-21,Furniture,South,5,0.2,147.4,1388.08
+2024-01-26,Office Supplies,South,5,0.1,975.37,4417.24
+2024-08-10,Furniture,North,6,0.1,224.41,1483.2
+2024-07-11,Office Supplies,West,2,0.1,16.52,125.87
+2024-03-04,Office Supplies,West,7,0.1,501.02,5089.81
+2024-12-07,Office Supplies,West,8,0.05,763.27,4175.69
+2024-10-01,Office Supplies,South,2,0,27.33,167.84
+2024-03-30,Technology,North,2,0.2,164.79,1418.4
+2024-08-10,Furniture,West,3,0.05,117.74,2300.82
+2024-07-27,Furniture,East,7,0.05,911.57,3070.24
+2024-08-01,Technology,North,1,0.05,115.36,452.07
+2024-10-02,Office Supplies,West,10,0.05,984.42,5216.46
+2024-10-10,Furniture,West,10,0.05,769.76,4295.55
+2024-10-12,Furniture,East,7,0.2,423.8,1527.57
+2024-03-04,Office Supplies,West,10,0.05,973.53,8676.66
+2024-01-12,Technology,North,5,0.1,588.07,3486.7
+2024-08-25,Furniture,West,2,0.2,62.61,317.12
+2024-11-01,Furniture,North,7,0.05,178.83,1610.66
+2024-11-19,Furniture,East,1,0,80.4,609.24
+2024-05-16,Office Supplies,East,1,0,114.39,643.19
+2024-08-18,Furniture,West,10,0.2,675.33,2358.68
+2024-11-05,Technology,South,2,0.05,23.64,285.67
+2024-05-05,Technology,North,10,0.1,1093.77,5679.84
+2024-08-16,Technology,South,7,0.2,1048.08,4117.74
+2024-03-25,Technology,North,4,0.05,258.25,2952.78
+2024-07-25,Office Supplies,East,7,0.1,223.57,1380.73
+2024-09-19,Furniture,North,5,0.05,120.26,1429.78
+2024-05-24,Technology,North,1,0.2,29.89,167.7
+2024-06-06,Office Supplies,South,5,0.2,207.62,1090.24
+2024-01-27,Technology,North,3,0.05,202.85,1752.76
+2024-02-08,Technology,East,8,0.05,668.17,3937.5
+2024-11-03,Furniture,East,8,0.05,423.79,2112.18
+2024-11-02,Furniture,South,5,0.2,233.09,1006.88
+2024-10-03,Technology,North,7,0,173.17,1716.66
+2024-03-30,Technology,East,6,0.05,663.69,3414.77
+2024-02-12,Furniture,South,9,0.2,1016.13,6255.78
+2024-06-28,Office Supplies,East,6,0.05,230.14,4403.94
+2024-05-22,Office Supplies,South,5,0.05,905.76,3395.4
+2024-02-26,Office Supplies,South,10,0.1,1917.18,8550.3
+2024-02-18,Furniture,North,7,0.2,295.62,2199.77
+2024-11-30,Office Supplies,North,9,0.2,910.87,6537.01
+2024-03-15,Furniture,East,2,0.1,189.02,1572.02
+2024-01-30,Office Supplies,East,10,0,273.68,975.14
+2024-01-29,Office Supplies,South,8,0.05,822.14,5900.97
+2024-02-15,Furniture,South,4,0.05,208.2,2835.89
+2024-05-27,Office Supplies,West,1,0.2,155.52,658.72
+2024-10-08,Technology,West,8,0.2,199.45,2650.34
+2024-12-14,Technology,South,7,0,1065.73,6679.09
+2024-11-06,Furniture,East,8,0,845.12,3098.76
+2024-04-05,Furniture,North,6,0.1,282.25,1492.69
+2024-12-05,Office Supplies,South,2,0.2,162.91,1010.78
+2024-05-05,Office Supplies,East,6,0.2,494.78,1800.89
+2024-08-15,Office Supplies,West,10,0.05,1604.0,7999.6
+2024-01-27,Technology,North,10,0.2,1316.69,5700.14
+2024-05-31,Technology,South,2,0.05,78.5,542.26
+2024-05-05,Furniture,South,8,0.2,276.39,2445.38
+2024-12-17,Technology,East,4,0.1,861.25,3388.38
+2024-12-26,Technology,North,2,0,47.76,284.14
+2024-08-06,Furniture,West,1,0.1,184.57,628.8
+2024-07-31,Office Supplies,East,6,0,768.43,3680.56
+2024-09-30,Technology,East,9,0.05,485.27,3286.34
+2024-09-10,Furniture,South,2,0,22.9,422.77
+2024-10-14,Technology,North,6,0.05,101.94,1998.52
+2024-10-11,Furniture,South,4,0,71.88,511.74
+2024-07-24,Technology,North,9,0.2,1625.91,6359.7
+2024-09-07,Technology,West,1,0.05,76.01,290.49
+2024-03-19,Technology,North,4,0.2,565.71,3188.01
+2024-01-28,Technology,East,5,0.1,143.3,2555.41
+2024-05-27,Furniture,South,3,0,165.92,1092.11
+2024-09-02,Office Supplies,West,9,0,1079.61,3630.53
+2024-04-19,Office Supplies,East,9,0.2,1257.65,5417.26
+2024-07-27,Office Supplies,West,7,0.05,1353.31,4714.22
+2024-01-11,Office Supplies,South,9,0.05,563.73,4312.95
+2024-04-25,Furniture,West,6,0,705.26,2880.96
+2024-07-11,Technology,South,1,0.05,50.87,582.67
+2024-12-06,Technology,West,5,0.05,564.29,2225.79
+2024-11-10,Furniture,North,4,0.2,753.13,2811.78
+2024-05-08,Office Supplies,North,1,0.05,32.43,306.98
+2024-08-06,Technology,South,10,0.05,174.0,1128.33
+2024-09-05,Office Supplies,South,1,0.1,11.36,52.1
+2024-10-25,Office Supplies,West,7,0.2,1451.36,5583.23
+2024-09-10,Office Supplies,East,10,0.1,936.4,6438.1
+2024-05-23,Furniture,East,2,0,355.09,1248.34
+2024-05-26,Furniture,East,10,0.2,298.13,1586.07
+2024-01-08,Office Supplies,North,2,0.1,7.49,124.97
+2024-12-14,Furniture,West,6,0,809.93,5887.36
+2024-03-30,Technology,North,4,0.1,115.23,1712.49
+2024-09-23,Technology,East,6,0.05,675.87,2253.37
+2024-02-10,Office Supplies,South,9,0.05,698.39,2836.23
+2024-02-22,Technology,East,5,0.05,515.09,3572.69
+2024-02-11,Technology,West,10,0.2,1138.4,6074.02
+2024-12-04,Technology,West,10,0,652.88,4150.5
+2024-09-07,Furniture,North,4,0.05,488.68,3244.77
+2024-12-10,Office Supplies,East,2,0.05,100.97,830.82
+2024-03-23,Technology,East,4,0.2,222.6,1068.76
+2024-09-02,Office Supplies,West,7,0.2,856.35,3046.65
+2024-01-05,Technology,East,3,0,126.67,1519.37
+2024-12-21,Office Supplies,East,1,0,87.68,654.17
+2024-07-29,Office Supplies,South,7,0.2,106.56,1260.33
+2024-01-04,Technology,East,8,0.2,1528.12,5124.65
+2024-04-03,Office Supplies,West,6,0.2,499.68,2479.9
+2024-02-21,Office Supplies,North,9,0.2,431.34,1474.52
+2024-07-17,Office Supplies,West,2,0.05,315.0,1469.93
+2024-07-13,Furniture,North,9,0.2,1655.67,6010.04
+2024-03-15,Technology,West,2,0,389.31,1747.34
+2024-04-14,Technology,South,2,0,83.25,538.64
+2024-12-06,Technology,North,6,0,401.02,1814.79
+2024-12-25,Technology,North,6,0,98.8,1135.02
+2024-07-14,Technology,North,5,0,85.22,571.74
+2024-12-02,Furniture,North,3,0,48.22,656.83
+2024-11-09,Office Supplies,North,7,0.2,440.59,1654.57
+2024-10-10,Office Supplies,East,3,0,40.44,332.05
+2024-07-09,Office Supplies,West,10,0.05,1288.14,9036.79
+2024-11-01,Technology,East,2,0.2,121.73,701.35
+2024-04-09,Office Supplies,East,2,0,306.57,1752.65
+2024-06-04,Office Supplies,South,7,0,273.49,1880.13
+2024-05-01,Furniture,West,7,0,624.89,3703.08
+2024-11-29,Office Supplies,North,1,0,173.55,727.41
+2024-02-11,Technology,North,8,0.2,511.73,3103.35
+2024-03-17,Furniture,East,6,0,1115.24,4910.91
+2024-09-13,Office Supplies,South,8,0.2,772.55,2635.98
+2024-03-26,Technology,East,7,0,567.9,4473.99
+2024-02-09,Office Supplies,North,3,0,553.92,2276.45
+2024-06-13,Technology,West,6,0.05,371.62,2481.41
+2024-08-13,Furniture,East,7,0.2,1501.41,5448.24
+2024-03-01,Furniture,West,1,0,182.43,661.27
+2024-11-09,Office Supplies,North,5,0.2,520.6,3317.28
+2024-06-11,Furniture,West,6,0.1,199.39,687.25
+2024-06-20,Office Supplies,West,1,0.2,32.75,125.42
+2024-01-15,Office Supplies,North,10,0.1,1915.67,6871.77
+2024-04-14,Technology,North,6,0.1,311.88,1767.41
+2024-10-23,Technology,East,10,0.1,173.86,1387.32
+2024-12-20,Office Supplies,East,1,0,33.29,170.18
+2024-10-28,Technology,South,7,0.1,502.47,4095.43
+2024-04-22,Furniture,North,8,0,648.39,2592.55
+2024-04-29,Office Supplies,North,7,0.1,591.33,3429.22
+2024-12-29,Furniture,West,8,0,186.45,1707.86
+2024-09-20,Furniture,East,6,0.05,184.93,2797.29
+2024-03-17,Technology,West,7,0,1079.45,6371.83
+2024-06-09,Office Supplies,East,7,0.2,47.69,336.24
+2024-10-27,Technology,West,8,0.2,551.85,3511.81
+2024-11-24,Technology,East,5,0.1,660.0,2418.69
+2024-08-17,Technology,North,9,0.1,598.41,3722.29
+2024-04-01,Furniture,West,4,0.2,87.97,305.72
+2024-08-09,Technology,North,1,0.1,167.54,831.15
+2024-09-19,Furniture,South,3,0.1,48.8,952.82
+2024-11-20,Furniture,West,8,0,935.04,5666.09
+2024-01-03,Furniture,South,4,0.05,246.53,2280.42
+2024-06-01,Furniture,West,7,0.2,98.47,1000.76
+2024-09-26,Technology,South,4,0.05,358.13,2548.45
+2024-05-15,Office Supplies,West,1,0.05,34.01,128.88
+2024-03-30,Office Supplies,North,10,0.05,141.36,1178.16
+2024-02-12,Technology,East,3,0,181.98,878.47
+2024-09-29,Furniture,West,4,0,148.06,1782.96
+2024-12-15,Technology,South,3,0.1,170.86,634.5
+2024-10-18,Technology,East,2,0.1,9.64,131.71
+2024-05-30,Furniture,South,3,0,156.0,569.04
+2024-06-05,Furniture,West,3,0.05,48.59,727.96
+2024-11-19,Office Supplies,West,9,0.05,575.57,2919.43
+2024-02-11,Furniture,North,8,0.1,481.93,1910.09
+2024-05-09,Office Supplies,East,3,0.05,69.31,418.52
+2024-12-28,Technology,South,2,0,44.45,702.46
+2024-06-17,Furniture,West,9,0,469.47,4409.74
+2024-08-07,Office Supplies,North,1,0.2,134.44,454.41
+2024-10-01,Technology,West,2,0.2,133.07,509.43
+2024-03-05,Technology,East,8,0,434.71,6774.88
+2024-11-06,Furniture,West,3,0.1,319.55,1993.49
+2024-09-16,Technology,West,4,0,127.25,2448.68
+2024-08-24,Office Supplies,West,4,0.2,151.47,1904.84
+2024-01-13,Furniture,East,7,0.1,524.6,4404.91
+2024-07-02,Technology,South,8,0.1,755.03,5070.4
+2024-12-24,Office Supplies,North,6,0,583.54,4888.91
+2024-05-22,Technology,North,8,0.2,620.73,6088.61
+2024-02-16,Furniture,East,8,0.2,162.86,1133.14
+2024-09-15,Technology,North,1,0.1,185.39,896.57
+2024-04-24,Furniture,South,10,0.2,1394.23,6311.05
+2024-09-12,Furniture,North,4,0,293.07,2017.44
+2024-10-09,Furniture,East,3,0.2,289.3,1321.58
+2024-02-07,Furniture,North,5,0.1,333.81,2322.34
+2024-11-16,Office Supplies,West,3,0,440.83,1594.52
+2024-06-12,Office Supplies,South,1,0.2,167.67,704.1
+2024-08-23,Office Supplies,West,1,0.05,51.21,416.05
+2024-10-16,Technology,East,1,0.05,86.9,552.28
+2024-12-18,Office Supplies,East,5,0.2,299.02,2981.93
+2024-09-25,Furniture,South,10,0,1099.28,6674.43
+2024-05-17,Office Supplies,North,9,0,1182.25,5548.59
+2024-01-09,Office Supplies,North,7,0.2,391.36,4206.38
+2024-10-18,Office Supplies,East,5,0.2,127.69,1793.28
+2024-01-02,Office Supplies,West,3,0.1,163.62,2661.87
+2024-12-16,Technology,East,1,0.05,124.32,534.46
+2024-05-12,Office Supplies,South,8,0.2,126.68,2107.06
+2024-11-02,Furniture,North,6,0.2,523.74,3104.94
+2024-10-09,Furniture,West,8,0.1,752.95,3545.03
+2024-05-04,Furniture,East,8,0.05,828.67,3698.14
+2024-06-21,Technology,North,1,0.05,40.02,136.72
+2024-06-28,Office Supplies,South,3,0.05,334.68,1899.28
+2024-07-20,Furniture,West,8,0.05,299.08,1000.97
+2024-06-26,Office Supplies,South,3,0,182.71,711.56
+2024-08-18,Technology,East,8,0,1087.88,4889.46
+2024-04-01,Technology,West,10,0.05,307.37,1325.65
+2024-08-15,Office Supplies,West,5,0.1,791.0,3004.7
+2024-01-30,Technology,South,3,0,218.85,938.5
+2024-02-10,Technology,South,7,0,1454.01,6637.43
+2024-01-28,Office Supplies,West,9,0.2,294.12,2942.49
+2024-05-13,Furniture,East,2,0,104.13,1029.99
+2024-02-04,Office Supplies,South,6,0.2,221.86,1520.74
+2024-11-05,Furniture,West,3,0,288.0,1494.48
+2024-02-02,Technology,North,3,0,111.28,517.69
+2024-09-13,Technology,West,7,0.1,56.03,336.22
+2024-09-15,Office Supplies,West,3,0.2,426.59,2356.58
+2024-04-11,Office Supplies,West,1,0.1,109.14,415.57
+2024-11-25,Office Supplies,West,8,0.05,628.71,2231.13
+2024-04-14,Office Supplies,East,5,0.2,293.78,1542.44
+2024-08-09,Office Supplies,North,4,0.2,312.36,1607.08
+2024-12-16,Furniture,South,7,0.1,862.63,3337.79
+2024-05-17,Furniture,North,4,0.1,312.18,1560.52
+2024-08-28,Technology,South,6,0.2,43.17,351.39
+2024-01-04,Technology,South,7,0.1,141.46,1919.83
+2024-04-29,Furniture,North,1,0.2,65.32,298.02
+2024-11-20,Office Supplies,East,5,0,343.44,1351.64
+2024-10-06,Furniture,West,10,0,1006.08,9619.63
+2024-08-11,Furniture,North,9,0,709.95,5029.62
+2024-07-23,Technology,East,5,0.2,355.69,1487.63
+2024-01-20,Office Supplies,East,9,0.2,370.18,6335.45
+2024-07-15,Furniture,South,2,0,25.26,409.64
+2024-09-03,Furniture,North,5,0.1,225.39,897.81
+2024-01-24,Technology,East,1,0.1,60.4,685.41
+2024-10-18,Furniture,North,5,0.2,426.28,2833.69
+2024-07-11,Furniture,North,6,0.1,1347.09,5223.58
+2024-08-14,Office Supplies,East,7,0.05,632.24,3541.45
+2024-05-04,Office Supplies,West,7,0,1311.87,6280.12
+2024-07-10,Technology,North,9,0.1,574.14,2503.37
+2024-06-25,Technology,South,3,0,241.53,1003.64
+2024-11-16,Furniture,East,4,0,47.11,733.98
+2024-05-15,Office Supplies,East,3,0.05,125.82,1166.66
+2024-02-08,Office Supplies,West,10,0.2,844.56,4349.39
+2024-04-15,Furniture,North,2,0.05,446.52,1696.97
+2024-07-16,Technology,West,8,0,818.71,4645.38
+2024-04-28,Furniture,South,1,0.2,145.2,720.96
+2024-05-17,Office Supplies,North,8,0,1928.41,7419.91
+2024-02-01,Technology,West,6,0.05,997.59,4142.48
+2024-12-15,Furniture,East,2,0.05,203.98,980.24
+2024-03-23,Office Supplies,West,1,0.2,85.58,475.48
+2024-07-17,Office Supplies,South,9,0.1,1614.95,6371.56
+2024-01-28,Office Supplies,West,5,0.1,191.49,747.44
+2024-10-04,Technology,East,9,0.05,52.76,928.4
+2024-12-24,Furniture,South,8,0.2,792.06,5044.24
+2024-03-17,Office Supplies,East,7,0.05,156.96,1363.03
+2024-03-08,Office Supplies,East,8,0.1,36.36,471.83
+2024-01-20,Technology,West,7,0.2,325.09,1913.68
+2024-04-24,Technology,South,6,0,1529.52,5798.73
+2024-11-13,Office Supplies,West,1,0.05,49.1,484.01
+2024-05-19,Furniture,East,4,0.1,567.84,2297.18
+2024-02-28,Office Supplies,South,6,0.2,411.23,2258.95
+2024-09-11,Technology,East,4,0.1,278.75,1186.4
+2024-02-03,Office Supplies,West,4,0.1,682.68,2473.66
+2024-05-19,Furniture,South,7,0.05,31.63,532.52
+2024-10-03,Furniture,South,3,0.2,264.04,1442.11
+2024-03-17,Technology,South,7,0.2,91.12,367.88
+2024-04-11,Technology,South,9,0.1,186.53,1114.64
+2024-07-09,Technology,South,2,0,101.65,694.36
+2024-07-06,Furniture,East,8,0.05,918.01,7148.65
+2024-09-08,Furniture,North,3,0.2,104.99,981.44
+2024-03-24,Furniture,East,4,0,764.73,3636.29
+2024-04-05,Office Supplies,West,2,0.1,322.42,1432.25
+2024-06-22,Furniture,South,5,0.05,248.04,1208.52
+2024-08-30,Office Supplies,South,7,0,389.86,3662.66
+2024-04-30,Furniture,East,5,0,47.19,293.43
+2024-04-16,Office Supplies,South,9,0.05,1631.18,7189.52
+2024-07-03,Technology,South,5,0,304.65,2376.89
+2024-03-06,Office Supplies,West,8,0.1,1047.78,4270.61
+2024-02-25,Technology,South,6,0.1,701.06,5102.02
+2024-05-14,Office Supplies,East,1,0.05,15.85,154.16
+2024-09-15,Technology,West,9,0,495.86,8575.79
+2024-11-14,Office Supplies,West,5,0,239.62,1458.82
+2024-12-09,Furniture,South,3,0.1,113.93,1069.98
+2024-06-06,Furniture,South,2,0.05,249.48,1663.49
+2024-05-14,Office Supplies,North,8,0.05,623.84,5905.78
+2024-08-04,Office Supplies,East,6,0,631.88,5169.35
+2024-05-14,Furniture,West,7,0.1,95.9,994.46
+2024-10-22,Furniture,North,6,0.05,798.91,3188.6
+2024-07-09,Technology,South,2,0.05,65.79,429.91
+2024-07-21,Office Supplies,East,8,0.1,495.1,2668.8
+2024-04-18,Office Supplies,North,5,0.2,355.6,2484.7
+2024-02-08,Furniture,East,8,0,223.97,4089.02
+2024-10-25,Technology,East,5,0,646.87,2732.44
+2024-03-23,Technology,East,10,0.05,1399.0,8552.27
+2024-01-05,Technology,West,10,0,2770.81,9679.94
+2024-03-04,Furniture,South,1,0,36.45,301.03
+2024-08-20,Office Supplies,East,6,0.05,197.24,1442.01
+2024-03-14,Furniture,East,2,0.05,30.64,316.67
+2024-09-18,Furniture,North,4,0.1,56.81,529.21
+2024-11-24,Technology,West,7,0.1,558.18,3154.24
+2024-10-03,Furniture,East,6,0.2,276.3,1977.66
+2024-09-02,Office Supplies,North,7,0,501.73,3554.91
+2024-06-20,Office Supplies,North,9,0.1,1423.57,6501.53
+2024-08-27,Office Supplies,West,9,0.1,590.28,7568.93
+2024-07-01,Furniture,South,4,0,140.46,1220.13
+2024-07-17,Office Supplies,East,8,0.1,559.96,3614.34
+2024-12-11,Furniture,North,4,0.05,647.95,3585.24
+2024-11-25,Office Supplies,West,1,0.1,6.74,87.66
+2024-03-27,Office Supplies,North,8,0.2,488.96,2825.31
+2024-11-10,Technology,East,6,0.05,1026.93,5195.9
+2024-11-24,Office Supplies,South,1,0.2,45.13,602.35
+2024-10-13,Office Supplies,North,2,0.1,26.37,134.05
+2024-01-27,Furniture,West,6,0.05,145.89,2161.41
+2024-02-01,Office Supplies,East,5,0.2,394.39,1544.09
+2024-01-02,Office Supplies,North,6,0.1,346.14,1436.22
+2024-12-24,Office Supplies,South,4,0.2,16.88,205.59
+2024-06-15,Office Supplies,East,9,0.2,596.31,6876.13
+2024-03-04,Technology,South,8,0.1,442.48,3475.02
+2024-09-16,Furniture,West,4,0.05,293.77,993.8
+2024-12-11,Technology,East,4,0.1,309.07,1046.61
+2024-11-10,Technology,South,10,0.05,2240.97,8328.09
+2024-01-05,Technology,West,1,0.1,161.25,724.47
+2024-06-25,Office Supplies,North,2,0.05,341.37,1680.51
+2024-07-28,Furniture,East,1,0.05,143.76,483.71
+2024-12-18,Furniture,East,4,0.05,212.85,1533.8
+2024-11-16,Technology,South,3,0,840.69,2921.84
+2024-08-13,Office Supplies,South,1,0.1,49.34,352.69
+2024-01-28,Furniture,West,10,0.2,300.08,1326.7
+2024-09-11,Office Supplies,West,6,0.05,234.14,1141.14
+2024-06-14,Furniture,South,9,0.2,162.57,663.28
+2024-12-28,Furniture,East,6,0.1,905.76,5094.44
+2024-03-25,Technology,North,2,0,212.33,1788.33
+2024-01-19,Office Supplies,South,3,0.2,14.53,203.51
+2024-10-23,Furniture,North,10,0.1,680.75,4593.28
+2024-10-07,Technology,South,3,0.2,424.11,1993.88
+2024-09-03,Office Supplies,East,7,0,352.92,1514.2
+2024-09-23,Office Supplies,South,1,0.1,65.49,371.65
+2024-06-30,Technology,East,5,0.2,366.96,1603.05
+2024-12-26,Technology,South,7,0.05,1832.78,6294.73
+2024-11-03,Technology,North,6,0.2,260.34,1033.45
+2024-02-29,Furniture,East,8,0.2,93.24,587.76
+2024-10-13,Office Supplies,East,4,0.1,598.16,2946.98
+2024-07-12,Furniture,South,4,0.1,112.69,1729.47
+2024-09-11,Furniture,West,4,0.1,86.08,1416.82
+2024-10-13,Furniture,West,10,0,444.49,2896.17
+2024-12-29,Office Supplies,West,9,0,115.83,790.32
+2024-02-07,Technology,South,8,0.1,790.84,5595.18
+2024-10-25,Furniture,West,6,0.1,96.26,602.35
+2024-03-11,Furniture,East,3,0.1,76.11,784.47
+2024-07-28,Furniture,West,4,0,488.83,3237.59
+2024-10-07,Furniture,East,7,0,790.64,4299.09
+2024-06-19,Technology,South,7,0.1,306.03,4806.19
+2024-11-07,Furniture,North,2,0.1,250.05,1432.88
+2024-04-18,Technology,North,2,0.05,46.9,238.12
+2024-10-24,Office Supplies,South,3,0.1,197.49,1458.14
+2024-01-07,Technology,North,1,0.1,34.97,617.38
+2024-09-07,Furniture,South,1,0.05,76.52,495.28
+2024-08-09,Technology,East,9,0.05,386.55,2949.59
+2024-11-18,Furniture,North,8,0,1091.89,6192.73
+2024-02-17,Office Supplies,North,6,0.05,640.3,4387.45
+2024-10-12,Furniture,West,10,0,291.18,2898.3
+2024-09-06,Technology,East,2,0.2,122.11,973.14
+2024-02-05,Office Supplies,South,1,0.2,41.92,288.7
+2024-12-04,Office Supplies,North,4,0,505.46,2530.07
+2024-09-28,Technology,West,7,0.1,763.71,3682.37
+2024-01-14,Technology,North,1,0.05,259.06,895.49
+2024-09-27,Furniture,East,6,0.1,980.87,4249.48
+2024-12-05,Technology,South,6,0.1,148.34,1642.35
+2024-12-12,Furniture,North,8,0.2,1201.78,5453.59
+2024-06-05,Office Supplies,West,6,0,555.47,5365.63
+2024-08-27,Technology,West,4,0.05,109.89,1155.73
+2024-09-13,Furniture,North,6,0.05,415.13,2532.28
+2024-05-07,Technology,South,1,0.2,137.27,732.61
+2024-04-18,Technology,South,6,0.2,260.25,3127.41
+2024-01-08,Furniture,East,7,0.05,1024.21,5270.13
+2024-03-15,Furniture,East,9,0.1,232.85,3482.41
+2024-05-02,Technology,South,3,0,43.66,376.02
+2024-07-12,Office Supplies,West,10,0,1742.92,6848.66
+2024-09-18,Furniture,West,4,0.1,543.24,3596.7
+2024-07-31,Office Supplies,South,5,0.2,335.74,2819.44
+2024-11-12,Office Supplies,North,10,0,802.96,9162.12
+2024-04-28,Technology,South,7,0,269.76,3660.72
+2024-02-07,Furniture,North,4,0.2,191.79,855.72
+2024-08-20,Office Supplies,North,6,0,767.55,5552.65
+2024-05-02,Office Supplies,West,8,0,1118.01,4727.86
+2024-06-16,Office Supplies,North,4,0.1,182.32,2058.1
+2024-07-13,Technology,East,7,0.05,566.61,3819.33
+2024-05-20,Furniture,East,10,0.1,79.57,1073.2
+2024-05-03,Office Supplies,East,2,0,155.65,1221.12
+2024-05-16,Office Supplies,South,7,0.1,260.32,1880.22
+2024-08-22,Office Supplies,West,6,0.05,533.5,2961.31
+2024-04-07,Office Supplies,South,8,0.05,821.19,6069.5
+2024-03-15,Technology,North,8,0,1018.56,5889.47
+2024-09-03,Technology,East,7,0.05,184.21,2672.25
+2024-05-13,Office Supplies,West,3,0,194.08,1274.4
+2024-08-12,Office Supplies,North,5,0.1,550.34,3434.27
+2024-03-31,Office Supplies,South,1,0.05,32.01,212.15
+2024-05-30,Office Supplies,East,3,0,233.23,837.1
+2024-03-03,Furniture,North,10,0.1,1327.93,8585.66
+2024-08-17,Office Supplies,West,4,0.1,564.51,3545.33
+2024-06-23,Furniture,South,2,0.2,137.55,905.71
+2024-10-19,Office Supplies,South,3,0.2,561.8,2331.3
+2024-01-28,Technology,South,8,0,329.48,1238.48
+2024-05-10,Office Supplies,West,2,0.2,409.3,1509.16
+2024-08-28,Technology,North,10,0,514.83,2480.72
+2024-07-27,Office Supplies,South,9,0.1,1215.38,6797.96
+2024-01-02,Furniture,North,9,0,775.53,5161.81
+2024-03-27,Technology,East,1,0.2,171.06,656.79
+2024-08-17,Office Supplies,West,3,0.05,471.18,2296.01
+2024-03-06,Office Supplies,South,4,0.05,119.74,2190.4
+2024-11-12,Office Supplies,West,1,0.2,109.24,556.85
+2024-03-11,Technology,West,6,0,517.37,3728.97
+2024-06-17,Office Supplies,East,8,0.1,112.31,553.17
+2024-04-29,Furniture,North,6,0,1106.76,4271.62
+2024-11-24,Furniture,West,3,0.05,308.72,1882.21
+2024-08-15,Technology,North,3,0.1,376.67,2270.45
+2024-05-29,Technology,North,10,0,259.4,866.86
+2024-09-01,Office Supplies,North,2,0.2,120.21,984.95
+2024-03-03,Technology,West,3,0,373.5,2508.42
+2024-10-07,Furniture,West,10,0.1,946.59,4668.42
+2024-07-08,Technology,East,2,0.1,25.53,137.27
+2024-12-19,Office Supplies,South,1,0.05,73.09,831.93
+2024-07-18,Technology,South,2,0.1,110.47,1076.11
+2024-10-29,Furniture,East,1,0,46.46,249.93
+2024-01-05,Furniture,East,8,0.05,166.3,1114.9
+2024-12-19,Furniture,South,9,0.1,601.82,2039.88
+2024-12-01,Technology,West,7,0.1,391.43,3307.11
+2024-05-09,Technology,North,9,0.1,587.98,8073.98
+2024-03-10,Furniture,East,7,0,155.46,755.88
+2024-07-21,Furniture,North,7,0.1,976.1,5015.19
+2024-12-20,Technology,East,8,0.05,462.88,2368.44
+2024-05-09,Technology,North,1,0.05,29.95,351.36
+2024-01-26,Technology,East,7,0.2,682.45,4370.1
+2024-09-29,Office Supplies,West,4,0.1,53.86,705.05
+2024-08-01,Furniture,North,9,0.1,318.62,2048.37
+2024-01-16,Office Supplies,South,10,0.05,123.45,1396.42
+2024-07-25,Technology,North,5,0,370.73,3476.09
+2024-04-08,Office Supplies,West,8,0.2,1117.07,4706.36
+2024-05-14,Office Supplies,East,7,0.2,193.7,1196.31
+2024-09-26,Technology,East,9,0,1349.75,7401.89
+2024-09-16,Furniture,East,10,0.05,1504.05,8018.62
+2024-01-14,Technology,East,4,0.2,89.43,663.71
+2024-10-27,Technology,South,9,0.05,812.72,6930.71
+2024-03-22,Office Supplies,West,9,0.1,297.26,1633.66
+2024-06-30,Office Supplies,East,7,0.1,439.54,2395.32
+2024-03-20,Technology,North,7,0.05,137.46,1837.56
+2024-08-07,Technology,North,9,0.2,191.99,3831.07
+2024-02-11,Technology,East,6,0,218.98,1266.23
+2024-10-19,Technology,East,2,0.2,84.84,955.92
+2024-06-25,Furniture,West,6,0,1358.09,4957.95
+2024-12-08,Furniture,East,3,0.2,317.12,1185.0
+2024-02-21,Technology,West,4,0.1,649.62,3261.12
+2024-06-12,Furniture,West,3,0,658.43,2483.53
+2024-05-11,Office Supplies,East,4,0.1,363.64,1453.62
+2024-07-02,Furniture,West,3,0,364.49,2291.09
+2024-06-24,Furniture,North,6,0.2,1094.39,3873.39
+2024-12-26,Office Supplies,South,4,0.1,634.16,3158.34
+2024-09-25,Furniture,West,8,0.2,495.4,4568.8
+2024-02-09,Furniture,East,7,0.05,170.21,1140.23
+2024-10-29,Technology,South,9,0.05,1586.5,5692.44
+2024-11-23,Office Supplies,North,4,0.2,876.56,3006.4
+2024-01-14,Furniture,West,2,0,202.91,1727.4
+2024-05-19,Furniture,North,10,0,314.71,2538.61
+2024-09-19,Technology,South,4,0.2,624.71,3119.37
+2024-02-05,Furniture,South,10,0.1,599.89,5532.14
+2024-07-20,Office Supplies,North,6,0,391.0,1701.21
+2024-02-01,Office Supplies,North,10,0,1053.48,5341.3
+2024-09-15,Technology,East,6,0.1,444.08,4883.52
+2024-05-23,Technology,North,10,0.05,329.03,1143.11
+2024-03-05,Furniture,West,9,0.2,1028.3,4413.34
+2024-05-07,Technology,South,6,0.05,943.92,3506.13
+2024-01-09,Office Supplies,South,3,0.2,71.08,471.84
+2024-04-04,Office Supplies,West,10,0.1,1487.11,6005.07
+2024-07-16,Furniture,West,6,0.2,1333.04,4574.48
+2024-05-06,Office Supplies,South,5,0.05,365.86,1742.81
+2024-07-26,Furniture,South,7,0.1,405.03,5639.02
+2024-12-17,Technology,West,7,0,1819.22,6765.85
+2024-03-10,Office Supplies,East,9,0.2,194.01,2483.01
+2024-10-05,Furniture,East,9,0.2,804.32,3504.14
+2024-04-07,Furniture,West,8,0.2,1450.28,5840.08
+2024-11-11,Technology,South,8,0.05,883.98,5257.87
+2024-06-09,Technology,West,10,0.2,841.42,7123.63
+2024-06-09,Furniture,North,7,0.2,180.07,1546.49
+2024-07-26,Office Supplies,North,8,0.05,221.62,3603.5
+2024-08-18,Technology,North,7,0.1,1621.08,5489.8
+2024-08-26,Office Supplies,East,7,0.05,202.89,1550.99
+2024-04-16,Furniture,East,1,0.1,38.13,477.93
+2024-05-28,Technology,West,9,0.2,1484.03,5854.03
+2024-03-30,Office Supplies,West,5,0.2,267.74,3090.74
+2024-02-25,Technology,West,4,0,939.28,3709.34
+2024-06-23,Technology,East,9,0.05,636.23,5437.11
+2024-08-29,Office Supplies,East,9,0.05,2079.85,7734.39
+2024-01-11,Furniture,South,7,0,365.65,5636.97
+2024-11-29,Technology,East,8,0,459.13,5886.14
+2024-06-24,Furniture,East,6,0.2,148.47,1252.41
+2024-12-18,Technology,West,9,0.2,149.86,2294.83
+2024-04-08,Technology,South,4,0.05,727.32,2531.24
+2024-12-08,Office Supplies,West,7,0.05,482.23,2472.77
+2024-05-16,Office Supplies,West,10,0.2,1256.32,4479.02
+2024-04-13,Office Supplies,West,10,0.1,1400.75,5006.66
+2024-07-16,Furniture,West,9,0,243.32,3289.24
+2024-01-24,Technology,North,4,0.05,215.77,2768.03
+2024-10-09,Office Supplies,East,5,0,866.44,3059.52
+2024-02-03,Furniture,South,4,0.2,393.02,2561.55
+2024-07-02,Furniture,North,5,0.05,848.07,3624.51
+2024-11-13,Office Supplies,North,7,0,1090.72,4718.26
+2024-01-28,Technology,North,10,0.2,302.51,1041.52
+2024-02-19,Furniture,South,7,0.2,172.84,1359.65
+2024-02-21,Office Supplies,North,3,0,363.58,1655.64
+2024-10-06,Furniture,East,4,0.05,605.39,3657.28
+2024-02-20,Office Supplies,South,9,0,559.02,2617.26
+2024-09-08,Office Supplies,North,5,0,957.09,3272.29
+2024-04-08,Furniture,North,6,0.2,729.7,4149.14
+2024-08-14,Technology,West,10,0,1615.54,5505.0
+2024-03-11,Furniture,South,2,0.1,25.57,499.27
+2024-10-08,Furniture,West,7,0,838.17,5868.72
+2024-11-05,Office Supplies,West,9,0.1,710.26,2962.23
+2024-08-02,Furniture,West,2,0.1,68.34,417.61
+2024-12-14,Furniture,North,9,0.05,230.02,3084.86
+2024-10-04,Office Supplies,North,3,0.05,81.8,778.17
+2024-03-08,Furniture,West,1,0.05,222.98,814.78
+2024-06-26,Furniture,South,10,0.1,685.92,2611.14
+2024-02-16,Technology,West,7,0.05,167.82,1091.49
+2024-02-15,Office Supplies,South,2,0.2,344.28,1281.54
+2024-04-08,Office Supplies,North,10,0.05,1260.64,4843.16
+2024-07-27,Furniture,East,6,0.05,44.15,642.57
+2024-08-16,Technology,East,2,0.2,106.28,378.15
+2024-04-12,Technology,South,7,0.2,59.96,364.4
+2024-11-18,Office Supplies,West,10,0.05,180.92,3051.31
+2024-11-23,Technology,South,4,0.2,67.71,269.19
+2024-09-24,Office Supplies,East,10,0.2,299.36,1273.33
+2024-07-27,Furniture,East,2,0.2,222.64,765.15
+2024-01-17,Technology,East,4,0,32.93,568.92
+2024-09-27,Office Supplies,East,7,0,189.89,2415.48
+2024-01-06,Furniture,West,7,0.1,240.03,1216.5
+2024-06-30,Technology,South,3,0.1,230.69,921.63
+2024-02-08,Furniture,South,10,0.1,1137.65,4030.61
+2024-01-21,Furniture,North,5,0.1,1276.66,4335.46
+2024-06-28,Office Supplies,West,8,0.1,729.82,6291.54
+2024-08-29,Technology,South,7,0.1,1766.55,6255.78
+2024-07-25,Furniture,East,8,0.2,278.76,1183.58
+2024-06-04,Technology,East,7,0,387.47,3823.26
+2024-08-20,Office Supplies,South,6,0.05,966.15,4000.79
+2024-04-19,Furniture,East,1,0,56.94,884.01
+2024-02-03,Furniture,East,10,0.1,109.77,1425.78
+2024-09-15,Office Supplies,East,5,0.1,287.55,969.59
+2024-06-09,Office Supplies,East,1,0.1,127.29,801.88
+2024-09-09,Technology,North,6,0.1,596.26,2364.21
+2024-06-26,Technology,West,2,0,56.56,290.12
+2024-09-01,Technology,North,1,0.2,65.88,292.95
+2024-04-16,Office Supplies,South,3,0,385.18,2215.15
+2024-11-01,Office Supplies,South,7,0.05,233.42,3139.97
+2024-05-21,Office Supplies,South,6,0.1,129.69,642.2
+2024-10-06,Technology,North,2,0.2,259.91,926.75
+2024-08-02,Office Supplies,South,4,0,106.63,409.13
+2024-05-24,Technology,South,5,0,97.54,389.61
+2024-02-15,Office Supplies,West,1,0,58.01,511.12
+2024-11-25,Technology,East,4,0,310.8,3556.09
+2024-02-16,Furniture,West,1,0.1,113.1,874.29
+2024-04-26,Technology,East,9,0.2,301.61,1946.94
+2024-03-13,Technology,North,7,0.1,358.16,5574.63
+2024-06-21,Furniture,North,8,0.1,990.78,6424.67
+2024-06-16,Technology,East,7,0.1,587.28,4832.42
+2024-06-07,Furniture,South,10,0.2,2024.31,7396.08
+2024-01-16,Furniture,West,2,0.05,293.22,1138.8
+2024-12-07,Furniture,South,2,0.05,45.02,295.62
+2024-01-04,Technology,North,10,0.1,1931.28,7289.45
+2024-02-28,Technology,East,7,0.1,871.7,6031.52
+2024-09-06,Furniture,East,4,0.2,475.01,2236.28
+2024-11-08,Technology,East,8,0.2,569.09,2485.88
+2024-02-16,Office Supplies,North,8,0.1,449.36,5682.18
+2024-03-03,Office Supplies,West,2,0.1,151.65,570.31
+2024-12-05,Office Supplies,East,7,0,878.41,3236.55
+2024-10-04,Technology,East,1,0,14.15,73.22
+2024-03-23,Furniture,West,10,0.2,601.85,2095.21
+2024-01-29,Furniture,South,5,0,147.21,923.43
+2024-01-28,Furniture,West,8,0.2,601.11,3007.22
+2024-06-04,Office Supplies,North,10,0,1293.38,7049.36
+2024-06-16,Office Supplies,North,7,0.2,344.2,5543.72
+2024-06-16,Office Supplies,West,6,0,337.8,1724.67
+2024-01-23,Technology,East,7,0.2,412.1,3832.63
+2024-07-06,Technology,South,5,0.05,585.01,3336.82
+2024-04-03,Technology,South,4,0.1,493.9,2553.29
+2024-03-20,Furniture,East,9,0.1,774.66,2967.76
+2024-12-18,Furniture,South,6,0.1,344.9,1635.37
+2024-05-02,Office Supplies,North,10,0,522.11,1888.85
+2024-05-12,Office Supplies,West,10,0.05,40.76,744.47
+2024-02-20,Office Supplies,West,10,0.05,2160.33,7786.94
+2024-05-25,Office Supplies,South,6,0.05,398.38,5219.79
+2024-05-18,Office Supplies,South,9,0.05,79.26,1256.17
+2024-09-05,Office Supplies,North,7,0,383.55,3900.83
+2024-03-06,Furniture,East,9,0,880.41,3375.28
+2024-05-29,Furniture,North,2,0.2,213.46,1448.82
+2024-06-22,Office Supplies,North,4,0.2,914.85,3167.44
+2024-04-26,Office Supplies,West,5,0.1,442.52,4233.66
+2024-12-23,Furniture,South,7,0,598.04,5117.3
+2024-11-27,Furniture,East,1,0.2,41.22,761.7
+2024-11-12,Furniture,North,10,0.05,390.55,1356.37
+2024-07-24,Office Supplies,South,2,0.1,225.49,1703.73
+2024-11-15,Technology,North,5,0.05,442.02,4274.1
+2024-05-30,Office Supplies,East,2,0.05,457.23,1868.14
+2024-03-19,Office Supplies,North,6,0.05,492.39,2170.79
+2024-08-24,Technology,West,1,0.2,45.84,356.35
+2024-04-03,Office Supplies,East,4,0,79.5,661.62
+2024-08-26,Furniture,North,4,0.05,184.34,2494.98
+2024-05-07,Office Supplies,North,1,0.1,72.13,427.0
+2024-10-14,Office Supplies,North,5,0.05,225.89,4432.53
+2024-06-30,Furniture,West,1,0,42.49,156.71
+2024-07-25,Technology,West,6,0.1,421.04,2806.75
+2024-03-17,Office Supplies,North,6,0.05,806.66,3286.84
+2024-09-26,Furniture,East,6,0.1,215.51,1075.86
+2024-07-10,Technology,North,8,0.2,144.72,593.66
+2024-11-20,Office Supplies,West,7,0.1,139.2,1414.84
+2024-01-23,Furniture,East,8,0,889.72,3434.07
+2024-09-22,Office Supplies,East,2,0.05,145.81,683.98
+2024-01-12,Office Supplies,North,6,0.2,586.24,3113.28
+2024-07-13,Office Supplies,North,9,0.1,963.29,7838.35
+2024-04-01,Technology,North,6,0.2,334.39,3101.61
+2024-06-03,Office Supplies,West,6,0.05,487.71,3633.36
+2024-09-12,Technology,South,6,0,817.83,4542.77
+2024-05-31,Technology,East,4,0.2,381.08,2032.97
+2024-04-15,Furniture,West,8,0.2,887.27,4110.23
+2024-12-12,Furniture,South,2,0,19.05,249.83
+2024-03-25,Technology,West,8,0.05,1414.16,4757.8
+2024-11-06,Technology,North,1,0,101.77,536.76
+2024-11-13,Office Supplies,South,10,0.1,451.37,2930.03
+2024-07-06,Technology,West,3,0.2,141.24,1184.86
+2024-03-18,Technology,North,1,0,52.45,222.05
+2024-12-01,Furniture,East,2,0.2,299.77,1501.84
+2024-06-02,Furniture,East,4,0.2,317.53,1073.81
+2024-09-06,Office Supplies,North,5,0.05,356.65,1844.15
+2024-08-20,Office Supplies,North,9,0.05,507.71,6413.4
+2024-10-24,Office Supplies,South,5,0.1,443.49,3412.46
+2024-01-22,Furniture,South,8,0.2,311.66,4130.08
+2024-01-28,Furniture,East,1,0.2,110.92,511.92
+2024-09-21,Furniture,East,4,0,334.32,2363.43
+2024-12-28,Office Supplies,North,7,0.1,387.86,3233.99
+2024-01-03,Office Supplies,North,10,0.2,1666.36,7156.24
+2024-12-25,Technology,East,6,0,286.45,4937.95
+2024-03-14,Office Supplies,West,10,0.1,1003.35,3669.82
+2024-06-03,Technology,East,2,0,257.74,1912.88
+2024-10-18,Office Supplies,North,8,0.2,523.77,5621.74
+2024-08-26,Furniture,East,10,0.1,63.87,1202.19
+2024-08-11,Office Supplies,East,1,0,103.02,743.36
+2024-01-12,Furniture,North,6,0.1,162.73,2257.43
+2024-07-27,Technology,North,9,0.05,142.13,1559.65
+2024-12-08,Furniture,West,7,0,156.15,910.05
+2024-03-13,Furniture,East,7,0.2,649.62,4315.03
+2024-10-08,Technology,East,6,0.1,945.91,4523.32
+2024-07-20,Technology,North,7,0.2,566.44,2118.88
+2024-08-12,Furniture,South,6,0.2,716.11,2489.05
+2024-08-21,Furniture,South,3,0.2,38.62,568.07
+2024-01-30,Furniture,West,10,0,187.59,705.17
+2024-08-14,Technology,West,7,0.05,814.61,3519.36
+2024-11-21,Technology,West,3,0.1,174.58,612.58
+2024-09-24,Technology,East,3,0.1,197.6,1196.9
+2024-12-18,Furniture,West,9,0.1,870.28,6101.54
+2024-11-10,Office Supplies,East,8,0.05,196.63,669.14
+2024-09-17,Technology,West,8,0.1,342.39,3164.67
+2024-01-31,Office Supplies,North,10,0.2,1450.12,6160.5
+2024-03-18,Furniture,West,6,0.1,307.32,1127.06
+2024-04-04,Office Supplies,East,6,0.05,670.7,2582.36
+2024-07-22,Technology,West,2,0.2,115.88,1502.97
+2024-10-27,Office Supplies,West,1,0.1,84.43,701.6
+2024-12-17,Office Supplies,North,7,0.2,89.32,1100.42
+2024-10-06,Technology,West,6,0.1,1148.57,4146.08
+2024-03-29,Technology,South,3,0.1,281.7,1630.12
+2024-05-26,Office Supplies,East,9,0.1,611.57,3352.53
+2024-02-15,Technology,South,9,0,2022.04,8137.41
+2024-09-16,Office Supplies,North,2,0,517.5,1728.95
+2024-10-23,Office Supplies,North,6,0.05,190.55,3422.13
+2024-11-30,Office Supplies,North,6,0,428.22,2048.45
+2024-12-16,Technology,North,9,0.1,305.46,2094.42
+2024-08-21,Technology,South,8,0,210.89,1878.27
+2024-05-12,Office Supplies,South,3,0.05,365.43,1412.96
+2024-06-06,Technology,North,3,0,313.95,1209.06
+2024-10-16,Furniture,West,10,0.1,197.75,750.34
+2024-12-27,Furniture,North,8,0,957.39,7745.82
+2024-12-06,Technology,West,5,0.1,237.57,1215.03
+2024-10-07,Technology,South,7,0.05,555.28,2932.38
+2024-01-09,Office Supplies,West,8,0.1,193.19,1516.47
+2024-05-05,Technology,West,1,0.1,63.68,682.33
+2024-07-15,Technology,South,2,0.2,37.26,135.92
+2024-01-22,Furniture,East,5,0,206.85,4073.7
+2024-10-08,Office Supplies,West,7,0.05,634.42,2531.6
+2024-07-17,Office Supplies,South,6,0.1,290.65,4941.85
+2024-03-03,Furniture,North,10,0,1106.46,5100.16
+2024-08-08,Technology,East,6,0.1,534.72,4448.81
+2024-01-11,Technology,West,1,0.1,96.21,513.16
+2024-07-29,Furniture,South,2,0.1,229.47,1351.7
+2024-11-04,Office Supplies,East,9,0.2,356.63,1861.9
+2024-10-03,Furniture,West,5,0,333.2,1328.51
+2024-12-20,Office Supplies,East,8,0.1,472.17,5521.81
+2024-04-08,Technology,West,5,0.1,481.18,2073.16
+2024-06-27,Office Supplies,North,4,0.2,235.88,817.94
+2024-04-20,Technology,East,9,0.1,1967.41,6612.35
+2024-10-14,Furniture,East,8,0.2,1221.31,6168.34
+2024-10-02,Furniture,North,10,0.2,1725.68,7806.22
+2024-07-24,Office Supplies,South,1,0.1,54.29,474.15
+2024-05-27,Office Supplies,South,5,0,53.59,455.51
+2024-04-25,Technology,West,1,0.2,206.54,725.19
+2024-10-18,Furniture,North,3,0.1,21.12,239.8
+2024-03-23,Furniture,North,5,0.1,524.19,2030.59
+2024-08-14,Technology,West,9,0.2,109.99,1250.51
+2024-09-25,Office Supplies,West,9,0.2,398.33,4020.41
+2024-12-02,Technology,South,5,0.05,480.72,4373.88
+2024-03-05,Office Supplies,East,9,0.1,1060.86,6145.39
+2024-12-04,Office Supplies,West,8,0.05,426.84,4961.52
+2024-09-22,Technology,North,4,0.05,253.0,1115.26
+2024-06-12,Technology,West,8,0,1056.11,4689.41
+2024-03-22,Office Supplies,West,8,0,84.14,1680.67
+2024-12-07,Office Supplies,East,9,0.05,645.4,2722.15
+2024-07-19,Furniture,North,1,0.2,91.44,390.01
+2024-01-23,Furniture,West,8,0,1830.58,7453.47
+2024-08-01,Technology,North,1,0,53.34,587.19
+2024-01-07,Technology,East,10,0,1300.58,5201.57
+2024-04-25,Technology,West,9,0.2,416.1,2523.93
+2024-07-13,Office Supplies,East,5,0.1,390.38,1577.68
+2024-11-29,Furniture,East,5,0.1,163.67,662.44
+2024-03-13,Technology,North,1,0,14.99,76.89
+2024-10-28,Furniture,South,2,0.1,106.29,429.94
+2024-07-14,Office Supplies,West,3,0.2,539.96,1817.0
+2024-11-27,Office Supplies,East,3,0.1,75.71,383.01
+2024-10-25,Furniture,North,3,0.05,22.96,175.76
+2024-07-29,Office Supplies,South,8,0.05,1699.68,5782.62
+2024-09-29,Furniture,South,10,0,1028.03,6500.59
+2024-02-21,Office Supplies,East,9,0.05,596.9,2113.45
+2024-01-27,Furniture,East,10,0,313.92,5532.73
+2024-04-29,Office Supplies,North,9,0.1,724.85,3463.11
+2024-06-03,Office Supplies,East,2,0,97.23,1045.1
+2024-03-16,Technology,East,7,0,66.92,451.11
+2024-02-10,Office Supplies,West,10,0.1,220.16,1517.91
+2024-11-03,Technology,West,10,0.05,1145.08,9349.16
+2024-11-19,Technology,West,5,0,466.59,2199.18
+2024-03-22,Furniture,East,6,0,571.7,3378.06
+2024-12-21,Office Supplies,West,8,0.05,317.0,2553.55
+2024-08-02,Technology,North,1,0.2,25.1,160.67
+2024-05-27,Office Supplies,South,9,0,2514.94,8963.98
+2024-07-22,Office Supplies,North,6,0.05,696.68,5498.52
+2024-01-24,Technology,East,3,0.1,159.12,1540.22
+2024-01-12,Furniture,North,5,0,367.12,1668.22
+2024-03-12,Technology,North,5,0,153.68,905.72
+2024-01-13,Furniture,East,8,0,900.44,4161.62
+2024-10-19,Technology,North,10,0.05,1185.51,6802.69
+2024-03-03,Office Supplies,East,1,0.05,111.46,883.64
+2024-05-12,Technology,North,9,0.1,255.12,2013.33
+2024-11-09,Furniture,East,3,0.2,202.49,1085.17
+2024-11-10,Technology,West,5,0.05,476.71,3092.61
+2024-01-02,Furniture,North,7,0,1157.61,5519.65
+2024-11-01,Furniture,West,5,0.2,100.99,786.17
+2024-05-09,Office Supplies,West,10,0,1886.08,6309.52
+2024-11-18,Office Supplies,North,1,0.1,161.01,853.97
+2024-05-26,Furniture,East,10,0.2,1197.7,4665.89
+2024-07-06,Technology,West,7,0.05,285.1,2178.59
+2024-05-21,Furniture,West,4,0.05,108.03,970.29
+2024-11-16,Office Supplies,South,5,0.05,254.91,1271.53
+2024-10-25,Office Supplies,West,2,0.2,29.54,195.86
+2024-08-06,Furniture,East,1,0,164.33,606.62
+2024-09-04,Technology,East,1,0,20.04,82.89
+2024-09-27,Technology,South,4,0.05,609.84,3663.6
+2024-12-05,Furniture,North,6,0.2,594.03,2722.61
+2024-02-02,Technology,South,7,0,343.13,5574.98
+2024-11-27,Office Supplies,West,1,0.05,109.19,864.31
+2024-08-27,Office Supplies,West,1,0.05,138.8,559.3
+2024-04-08,Office Supplies,North,8,0.2,977.8,3814.12
+2024-08-03,Technology,North,7,0.05,1922.0,6497.67
+2024-08-10,Technology,North,6,0.2,293.22,1038.21
+2024-02-10,Furniture,South,9,0,2043.3,8492.48
+2024-10-31,Office Supplies,East,5,0.1,288.99,3405.21
+2024-09-26,Furniture,North,6,0.2,387.59,2427.22
+2024-04-14,Technology,East,9,0.2,277.19,4617.79
+2024-08-23,Furniture,South,7,0,234.01,4495.4
+2024-05-06,Technology,South,6,0.1,916.51,4519.31
+2024-05-21,Office Supplies,South,4,0,453.31,1738.27
+2024-06-17,Office Supplies,West,6,0.2,505.91,3733.88
+2024-01-10,Furniture,East,7,0.05,852.94,3945.88
+2024-03-26,Furniture,South,2,0,46.55,170.47
+2024-05-14,Office Supplies,East,6,0,182.15,2161.76
+2024-10-31,Furniture,South,8,0.2,337.53,2668.44
+2024-07-17,Technology,North,6,0,1073.9,4064.22
+2024-05-21,Furniture,West,2,0.05,224.54,1788.87
+2024-09-21,Technology,East,8,0.1,76.12,664.42
+2024-04-03,Furniture,East,8,0.1,335.82,6128.15
+2024-08-05,Office Supplies,East,9,0.05,1256.24,8381.15
+2024-01-19,Technology,South,8,0.1,1404.98,5454.38
+2024-11-26,Technology,East,9,0,361.24,3208.97
+2024-02-15,Technology,East,4,0.05,342.95,2248.17
+2024-11-30,Technology,North,7,0.1,161.23,1101.2
+2024-02-17,Technology,South,10,0.05,292.54,4018.47
+2024-02-22,Office Supplies,North,5,0.05,342.66,1781.98
+2024-03-08,Office Supplies,West,4,0,344.69,2905.21
+2024-12-13,Office Supplies,South,4,0,414.87,2912.8
+2024-08-04,Technology,East,1,0.1,35.6,176.12
+2024-07-26,Furniture,North,4,0.05,340.58,2472.89
+2024-01-01,Technology,West,5,0.1,635.97,3549.66
+2024-10-21,Furniture,West,5,0.2,159.15,757.07
+2024-10-27,Technology,West,4,0.1,750.98,2643.57
+2024-03-23,Furniture,East,9,0.2,407.46,1999.07
+2024-02-09,Office Supplies,South,5,0.2,98.46,1003.16
+2024-04-08,Office Supplies,East,5,0.2,415.1,3238.16
+2024-02-22,Furniture,West,3,0.2,145.04,1420.44
+2024-03-30,Office Supplies,East,4,0.05,66.9,1303.82
+2024-08-20,Office Supplies,South,2,0.1,250.19,1006.59
+2024-06-05,Office Supplies,North,5,0.1,342.55,3428.12
+2024-02-19,Office Supplies,South,8,0.05,82.08,911.64
+2024-04-13,Office Supplies,West,10,0.05,939.89,3506.48
+2024-05-24,Technology,North,2,0.1,104.7,740.72
+2024-01-27,Office Supplies,East,7,0.2,383.61,4155.16
+2024-02-09,Furniture,East,10,0.1,856.98,6421.11
+2024-02-16,Technology,South,1,0,57.48,300.46
+2024-02-04,Furniture,West,3,0,10.98,175.43
+2024-12-16,Office Supplies,East,8,0.05,816.37,4484.31
+2024-03-27,Technology,East,5,0.1,78.81,474.49
+2024-03-03,Technology,East,10,0.1,194.94,2833.35
+2024-01-17,Technology,West,4,0,233.73,3230.17
+2024-11-01,Office Supplies,North,4,0,351.72,1235.53
+2024-11-30,Office Supplies,North,9,0,1365.2,8439.66
+2024-11-15,Office Supplies,East,1,0.1,4.79,81.46
+2024-10-04,Technology,East,4,0.2,156.97,607.58
+2024-04-12,Technology,West,5,0,295.36,4367.76
+2024-10-07,Office Supplies,North,2,0,355.54,1695.29
+2024-08-05,Furniture,South,6,0.1,362.75,2192.29
+2024-11-23,Office Supplies,East,5,0.2,75.93,346.51
+2024-01-11,Office Supplies,East,2,0,140.13,1555.14
+2024-01-03,Furniture,East,5,0.1,92.45,576.58
+2024-01-17,Furniture,East,9,0.2,540.07,2074.63
+2024-11-18,Technology,South,9,0.05,818.51,3478.34
+2024-02-10,Office Supplies,East,8,0.2,534.73,1977.85
+2024-05-28,Technology,West,2,0.05,113.57,1356.02
+2024-04-15,Office Supplies,North,2,0.2,189.98,1422.71
+2024-02-26,Office Supplies,East,1,0.05,106.67,872.25
+2024-12-07,Office Supplies,West,6,0.2,181.97,2962.8
+2024-10-04,Office Supplies,East,1,0.2,66.67,254.32
+2024-07-15,Technology,East,6,0.2,444.59,4643.56
+2024-07-27,Office Supplies,South,4,0.2,234.15,798.4
+2024-07-30,Furniture,East,7,0.05,1642.87,5663.62
+2024-08-02,Office Supplies,East,2,0.2,23.06,186.15
+2024-11-17,Office Supplies,West,6,0,139.28,798.34
+2024-06-02,Technology,North,6,0.05,498.43,4503.37
